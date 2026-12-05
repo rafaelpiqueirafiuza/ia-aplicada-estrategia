@@ -1928,6 +1928,71 @@ html[data-tema="claro"] .ft-brinca, html[data-tema="claro"] .ft-ctrl, html[data-
     <h1>IA aplicada à Estratégia e Competitividade</h1>
     <p class="lead">Os temas se abrem conforme a gente avança. Os que ainda vão ser construídos aparecem trancados.</p>
     <div class="atalhos"><button type="button" class="atalho glass" data-top="eu"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg></span><span><b>Quem sou eu</b><span class="d">Apresentação</span></span></button><button type="button" class="atalho glass" data-top="juntos"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><span><b>Bora montar juntos</b><span class="d">Quadro de ideias da turma</span></span></button><button type="button" class="atalho glass" data-top="cases"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg></span><span><b>Banco de cases</b><span class="d">Use Cases e Business Cases</span></span></button><button type="button" class="atalho glass" data-top="dinamicas"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9.5" r="2.5"/><path d="M3 20c0-3.6 2.7-5.8 6-5.8s6 2.2 6 5.8M15.5 14.6c3 0 5.5 1.7 5.5 5"/></svg></span><span><b>Dinâmicas</b><span class="d">Atividades em grupo</span></span></button><button type="button" class="atalho glass" data-top="videos"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></svg></span><span><b>Vídeos</b><span class="d">Trechos para discutir</span></span></button><button type="button" class="atalho glass" data-top="noticias"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11v16H7a2 2 0 01-2-2z"/><path d="M16 8h3v10a2 2 0 01-2 2"/><path d="M8 8h5M8 12h5M8 16h3"/></svg></span><span><b>Notícias</b><span class="d">Mercado e IA, recentes</span></span></button></div>
+    <!-- Mentor em IA: QR code e downloads por plataforma. As pastas ficam no Google Drive do professor
+         (Skill_Prof_Rafael_Fiuza/Prof_Rafael_Fiuza_para_alunos), compartilhadas com qualquer pessoa com o link. -->
+    <style>
+      .mentor-ia { display: grid; grid-template-columns: 190px 1fr auto; gap: 28px; align-items: center; margin-top: 30px; padding: 26px 30px; }
+      .mi-ilus svg { width: 100%; height: auto; display: block; overflow: visible; }
+      .mi-ilus .tela { fill: rgba(var(--fg-rgb), .08); stroke: rgba(var(--fg-rgb), .35); stroke-width: 1.5; }
+      .mi-ilus .bal { opacity: 0; transform-box: fill-box; transform-origin: center bottom; animation: mi-b1 7s infinite; }
+      .mi-ilus .bal-eu rect { fill: rgba(var(--fg-rgb), .22); }
+      .mi-ilus .bal-rf rect { fill: var(--vermelho); }
+      .mi-ilus .bal i, .mi-ilus .lin { fill: rgba(255,255,255,.85); }
+      .mi-ilus .bal-eu .lin { fill: rgba(var(--fg-rgb), .7); }
+      .mi-ilus .b2 { animation-name: mi-b2; } .mi-ilus .b3 { animation-name: mi-b3; }
+      .mi-ilus .dig { opacity: 0; animation: mi-dig 7s infinite; }
+      .mi-ilus .dig circle { fill: #fff; animation: mi-pulo .9s infinite; transform-box: fill-box; }
+      .mi-ilus .dig circle:nth-child(3) { animation-delay: .15s; } .mi-ilus .dig circle:nth-child(4) { animation-delay: .3s; }
+      .mi-ilus .av { fill: var(--vermelho); } .mi-ilus .av-t { fill: #fff; font: 700 11px Helvetica, Arial, sans-serif; }
+      @keyframes mi-b1 { 0% { opacity: 0; transform: scale(.6); } 5%, 88% { opacity: 1; transform: scale(1); } 94%, 100% { opacity: 0; transform: scale(1); } }
+      @keyframes mi-b2 { 0%, 30% { opacity: 0; transform: scale(.6); } 35%, 88% { opacity: 1; transform: scale(1); } 94%, 100% { opacity: 0; transform: scale(1); } }
+      @keyframes mi-b3 { 0%, 52% { opacity: 0; transform: scale(.6); } 57%, 88% { opacity: 1; transform: scale(1); } 94%, 100% { opacity: 0; transform: scale(1); } }
+      @keyframes mi-dig { 0%, 10% { opacity: 0; } 12%, 28% { opacity: 1; } 30%, 100% { opacity: 0; } }
+      @keyframes mi-pulo { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+      .mi-txt h2 { margin: 2px 0 8px; font-size: 26px; }
+      .mi-txt > p { margin: 0 0 16px; opacity: .88; max-width: 56ch; }
+      .mi-plats { display: flex; flex-wrap: wrap; gap: 10px; }
+      .mi-plat { display: flex; align-items: center; gap: 10px; padding: 9px 18px 9px 10px; border-radius: 999px; border: 1px solid rgba(var(--fg-rgb), .3); background: rgba(var(--fg-rgb), .08); color: var(--fg); text-decoration: none; transition: transform .2s, background .2s; }
+      .mi-plat:hover { transform: translateY(-3px); background: rgba(var(--fg-rgb), .2); }
+      .mi-plat .ic { width: 34px; height: 34px; border-radius: 50%; background: var(--vermelho); display: grid; place-items: center; flex: none; }
+      .mi-plat .ic svg { width: 18px; height: 18px; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .mi-plat b { display: block; font-size: 15.5px; } .mi-plat .d { font-size: 12.5px; opacity: .8; }
+      .mi-qr { border: 0; padding: 12px 12px 8px; border-radius: 22px; background: #fff; cursor: zoom-in; text-align: center; transition: transform .2s; }
+      .mi-qr:hover { transform: scale(1.04); }
+      .mi-qr img { width: 132px; height: 132px; display: block; }
+      .mi-qr span { display: block; color: #111; font-size: 11.5px; font-weight: 700; margin-top: 4px; }
+      @media (max-width: 900px) { .mentor-ia { grid-template-columns: 1fr; text-align: left; } .mi-ilus { max-width: 190px; } .mi-qr { justify-self: start; } }
+      @media (prefers-reduced-motion: reduce) { .mi-ilus .bal { animation: none; opacity: 1; } .mi-ilus .dig { display: none; } }
+    </style>
+    <section class="mentor-ia glass" aria-labelledby="mi-t">
+      <div class="mi-ilus" aria-hidden="true">
+        <svg viewBox="0 0 190 170">
+          <rect class="tela" x="6" y="4" width="178" height="162" rx="22"/>
+          <g class="bal bal-eu b1"><rect x="62" y="20" width="108" height="34" rx="14"/><rect class="lin" x="74" y="30" width="78" height="5" rx="2.5"/><rect class="lin" x="74" y="40" width="52" height="5" rx="2.5"/></g>
+          <circle class="av" cx="30" cy="84" r="14"/><text class="av-t" x="30" y="88" text-anchor="middle">RF</text>
+          <g class="dig"><rect x="50" y="72" width="52" height="26" rx="13" fill="var(--vermelho)"/><circle cx="64" cy="85" r="3.2"/><circle cx="76" cy="85" r="3.2"/><circle cx="88" cy="85" r="3.2"/></g>
+          <g class="bal bal-rf b2"><rect x="50" y="66" width="118" height="44" rx="14"/><rect class="lin" x="62" y="76" width="92" height="5" rx="2.5"/><rect class="lin" x="62" y="86" width="70" height="5" rx="2.5"/><rect class="lin" x="62" y="96" width="82" height="5" rx="2.5"/></g>
+          <g class="bal bal-rf b3"><rect x="50" y="118" width="96" height="34" rx="14"/><rect x="60" y="127" width="16" height="16" rx="3" fill="#fff"/><rect class="lin" x="82" y="128" width="52" height="5" rx="2.5"/><rect class="lin" x="82" y="138" width="36" height="5" rx="2.5"/></g>
+        </svg>
+      </div>
+      <div class="mi-txt">
+        <p class="rot-sec">Mentor em IA</p>
+        <h2 id="mi-t">Leve o Prof. Rafael para a sua IA</h2>
+        <p>Um mentor com o meu jeito de pensar e o material da disciplina. Ele tira dúvida, entrega o material de cada tema e ajuda a pensar o problema e o valor para o cliente antes da solução. Escolha onde você usa e baixe o kit:</p>
+        <div class="mi-plats">
+          <a class="mi-plat" href="https://drive.google.com/drive/folders/1m9_BfZJi0faxgojExkusmgpRLu45d-RZ" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></svg></span><span><b>Claude</b><span class="d">Skill · 3 minutos</span></span></a>
+          <a class="mi-plat" href="https://drive.google.com/drive/folders/1uzwuHSkrUgzinFgBe0SuK0Cjm8LaKjDg" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><span><b>ChatGPT</b><span class="d">GPT personalizado · 10 minutos</span></span></a>
+          <a class="mi-plat" href="https://drive.google.com/drive/folders/11jmEx03Uvld1FvGnP7aiQyPOQkF8toYQ" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3c.6 4.8 4.2 8.4 9 9-4.8.6-8.4 4.2-9 9-.6-4.8-4.2-8.4-9-9 4.8-.6 8.4-4.2 9-9z"/></svg></span><span><b>Gemini</b><span class="d">Gem · 10 minutos</span></span></a>
+        </div>
+      </div>
+      <button type="button" class="mi-qr" id="mi-qr" aria-label="Ampliar o QR code da pasta do mentor"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MSA0MSIgc2hhcGUtcmVuZGVyaW5nPSJjcmlzcEVkZ2VzIiA+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMGg0MXY0MWgtNDF6Ii8+PHBhdGggY2xhc3M9InFybGluZSIgc3Ryb2tlPSIjMTExIiBkPSJNMiAyLjVoN20xIDBoMm0xIDBoMW0xIDBoMm0zIDBoMm0yIDBoMW00IDBoMW0yIDBoN20tMzcgMWgxbTUgMGgxbTEgMGgxbTEgMGgxbTIgMGgxbTEgMGgxbTQgMGgzbTEgMGgxbTMgMGgxbTEgMGgxbTUgMGgxbS0zNyAxaDFtMSAwaDNtMSAwaDFtMSAwaDFtMSAwaDNtNSAwaDFtMSAwaDJtMSAwaDZtMSAwaDFtMSAwaDNtMSAwaDFtLTM3IDFoMW0xIDBoM20xIDBoMW0yIDBoM20xIDBoMW0yIDBoMm0xIDBoM20xIDBoM20xIDBoMm0xIDBoMW0xIDBoM20xIDBoMW0tMzcgMWgxbTEgMGgzbTEgMGgxbTEgMGgybTIgMGgxbTEgMGgybTEgMGgzbTEgMGgxbTIgMGgxbTEgMGgxbTEgMGgxbTEgMGgxbTEgMGgzbTEgMGgxbS0zNyAxaDFtNSAwaDFtMiAwaDFtMyAwaDZtMSAwaDRtMSAwaDFtNCAwaDFtNSAwaDFtLTM3IDFoN20xIDBoMW0xIDBoMW0xIDBoMW0xIDBoMW0xIDBoMW0xIDBoMW0xIDBoMW0xIDBoMW0xIDBoMW0xIDBoMW0xIDBoMW0xIDBoN20tMjggMWgybTEgMGgxbTEgMGgxbTEwIDBoNG0tMjkgMWgxbTIgMGg3bTEgMGgybTEgMGgzbTEgMGgxbTEgMGgxbTIgMGgybTEgMGgybTEgMGgxbTIgMGgxbTEgMGgzbS0zNiAxaDVtMSAwaDVtMSAwaDJtNSAwaDFtMSAwaDJtMSAwaDFtMSAwaDJtMyAwaDJtMSAwaDFtLTM1IDFoMW0xIDBoMm0xIDBoMm0xIDBoMm0xIDBoMm0zIDBoMW0zIDBoNW0xIDBoMm0xIDBoM20xIDBoMW0xIDBoMW0tMzcgMWgxbTIgMGgzbTEgMGgxbTIgMGgybTIgMGgybTEgMGgybTMgMGgxbTEgMGgxbTEgMGgxbTIgMGg4bS0zNyAxaDFtMSAwaDVtMTIgMGgybTMgMGgxbTMgMGgxbTEgMGgybTEgMGgxbTIgMGgxbS0zNSAxaDFtMiAwaDFtMSAwaDNtMSAwaDNtMSAwaDRtMiAwaDNtMSAwaDVtMiAwaDJtLTM0IDFoMm0yIDBoNG0xIDBoMm0xIDBoMW0xIDBoMm0xIDBoMW0xIDBoMW0xIDBoMm0yIDBoMW0xIDBoM20yIDBoNW0tMzcgMWgxbTMgMGgxbTIgMGgzbTEgMGg1bTEgMGgzbTMgMGgxbTIgMGgybTEgMGgzbTEgMGgybS0zMyAxaDJtMSAwaDRtMyAwaDFtMSAwaDFtMSAwaDJtMiAwaDFtMyAwaDNtMyAwaDFtMyAwaDFtMSAwaDFtLTM2IDFoMW0yIDBoMW00IDBoMW02IDBoM20xIDBoMW01IDBoMW0yIDBoMm0tMjkgMWgxbTIgMGgybTMgMGgxbTEgMGgybTEgMGgxbTEgMGgxbTIgMGgxbTEgMGgybTMgMGgxbTEgMGgybTMgMGgxbTEgMGgxbS0zNyAxaDFtMyAwaDJtMSAwaDNtMiAwaDJtMTEgMGgxbTEwIDBoMW0tMzcgMWgxbTEgMGg3bTEgMGgxbTIgMGgzbTEgMGgxbTUgMGgybTEgMGg4bS0zMyAxaDFtNyAwaDJtMSAwaDFtNiAwaDFtMiAwaDJtMiAwaDNtMyAwaDFtMSAwaDFtMSAwaDFtLTM2IDFoMm0zIDBoMm03IDBoNG0yIDBoMW0xIDBoMW0xIDBoNW0xIDBoMW0xIDBoMW0yIDBoMW0tMzMgMWgxbTIgMGgxbTIgMGgxbTEgMGgzbTEgMGgybTEgMGgybTEgMGgxbTEgMGgxbTEgMGgxbTMgMGg1bTEgMGgxbS0zNSAxaDNtMSAwaDFtMiAwaDFtMyAwaDZtMSAwaDFtMiAwaDJtMSAwaDJtMiAwaDNtMiAwaDJtLTM3IDFoMW0zIDBoMW0zIDBoMW0xIDBoMW0zIDBoMW0xIDBoMW0yIDBoM20xIDBoMm0yIDBoMm0xIDBoMW0xIDBoM20tMzUgMWgxMG0zIDBoMm0xIDBoNG0xIDBoMm0xIDBoNG02IDBoM20tMzcgMWgxbTEgMGgxbTEgMGgxbTMgMGgxbTEgMGgzbTEgMGgybTIgMGgxbTEgMGgxbTUgMGgxbTEgMGgzbTEgMGgzbTEgMGgxbS0zNyAxaDFtMSAwaDJtMiAwaDRtMiAwaDJtMiAwaDFtMyAwaDFtMSAwaDFtMSAwaDJtMSAwaDZtMSAwaDJtLTI4IDFoNW0yIDBoMm0yIDBoMW0xIDBoMW02IDBoMW0zIDBoMW0xIDBoMm0tMzYgMWg3bTEgMGg2bTEgMGgxbTMgMGgxbTEgMGgxbTEgMGgybTMgMGgxbTEgMGgxbTEgMGgxbTMgMGgxbS0zNyAxaDFtNSAwaDFtMSAwaDFtMSAwaDFtMiAwaDdtMiAwaDJtMSAwaDRtMyAwaDFtMyAwaDFtLTM3IDFoMW0xIDBoM20xIDBoMW0xIDBoMW0xIDBoM20xIDBoMW00IDBoMW0yIDBoMTFtMiAwaDJtLTM3IDFoMW0xIDBoM20xIDBoMW0xIDBoNG00IDBoMW0xIDBoMW0xIDBoMW0yIDBoMW01IDBoMm0yIDBoMm0xIDBoMW0tMzcgMWgxbTEgMGgzbTEgMGgxbTcgMGgzbTEgMGgxbTEgMGgxbTEgMGgybTggMGgybTIgMGgxbS0zNyAxaDFtNSAwaDFtMyAwaDJtNCAwaDJtNCAwaDFtMyAwaDFtMSAwaDNtMSAwaDVtLTM3IDFoN20xIDBoMW0xIDBoM20xIDBoM20xIDBoMW0xIDBoMW0yIDBoMm0xIDBoMW0xIDBoMW0xIDBoMm0xIDBoMm0xIDBoMSIvPjwvc3ZnPg==" alt="QR code da pasta do Prof. Rafael Fiuza no Google Drive"><span>Pasta com os três kits</span></button>
+    </section>
+    <script>(function () {
+      var b = document.getElementById('mi-qr'), ov = document.getElementById('qr-ov'), gr = document.getElementById('qr-grande');
+      if (!b || !ov || !gr) return;
+      b.addEventListener('click', function () { gr.src = b.querySelector('img').src; ov.hidden = false; void ov.offsetWidth; ov.classList.add('on'); document.getElementById('qr-fecha').focus(); });
+    })();</script>
+
     <p class="rot-sec rot-mapa">Temas</p>
     <div class="aulas" id="aulas" style="margin-top:12px"></div>
   </div>
